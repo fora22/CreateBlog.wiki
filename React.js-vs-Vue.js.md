@@ -1,4 +1,4 @@
-JavaScript의 대표적인 라이브러리 2개를 비교해보자! (Angular는 일단 가 있어)
+JavaScript의 대표적인 라이브러리 2개를 비교해보자! (Angular는 일단 저리 가봐)
 - Clipping {숫자} 는 어느 출처에서 글을 가져왔는지를 나타냅니다.
 
 # React.js 
