@@ -104,6 +104,7 @@ Vue.js 는 웹 페이지 화면을 개발하기 위한 Front-end Framework이다
 - Maintainable 유지보수와
 - Testable 테스팅이 편리하고
 - Progressive Framework 점진적인(진보적인) 프레임워크를 지향한다.
+
 <!-- vue_structure -->
 
 
