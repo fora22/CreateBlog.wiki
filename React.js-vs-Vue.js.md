@@ -104,7 +104,10 @@ Vue.js 는 웹 페이지 화면을 개발하기 위한 Front-end Framework이다
 - Maintainable 유지보수와
 - Testable 테스팅이 편리하고
 - Progressive Framework 점진적인(진보적인) 프레임워크를 지향한다.
+### Vue의 특징은 다음과 같다([Clipping 5](https://joshua1988.github.io/web-development/vuejs/vuejs-tutorial-for-beginner/#%EA%B8%80%EB%B3%B4%EB%8B%A4-%EB%8D%94-%EC%89%BD%EA%B2%8C-%EB%B0%B0%EC%9A%B0%EB%8A%94-vuejs-%EC%98%A8%EB%9D%BC%EC%9D%B8-%EA%B0%95%EC%A2%8C)).
 ![vue_structure](https://user-images.githubusercontent.com/48875566/100493576-75154a00-317b-11eb-9e31-2b0ccd4752d9.png)
+
+출처 : `Clipping 5`
 <!-- vue_structure -->
 
 
@@ -118,6 +121,10 @@ Vue.js 는 웹 페이지 화면을 개발하기 위한 Front-end Framework이다
 즉, Component로 UI를 구성하고 이는 재사용할 수 있다는 것은 React와 같다. 또한 Virtual DOM을 활용하고 Data에 따라 반응적(Reactvie)이며 유연하고 런타임 퍼포먼스가 괜찮다는 점도 React 와 같다. [한글로 된 Vue.js 공식 문서 - `Clipping 6`](https://kr.vuejs.org/v2/guide/comparison.html)
 
 # MVVM 패턴이란
+
+![mvvm](https://user-images.githubusercontent.com/48875566/100493584-98d89000-317b-11eb-9d62-e1a398396300.png)
+
+출처 : `Clipping 5`
 <!-- mvvm -->
 
 Backend 로직과 Client 의 마크업 & 데이터 표현단을 분리하기 위한 구조로 전통적인 MVC 패턴의 방식에서 기인하였다. 간단하게 생각해서 화면 앞단의 회면 동작 관련 로직과 뒷단의 DB 데이터 처리 및 서버 로직을 분리하고, 뒷단에서 넘어온 데이터를 Model 에 담아 View 로 넘어주는 중간 지점이라고 보면 되겠다.
