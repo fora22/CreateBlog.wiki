@@ -1,6 +1,6 @@
 # Gatsby
-- [Gatsby 가이드라인](Gatsby_guideline)
-- [Gatsby.js](Gatsby)
+- [Gatsby 가이드라인][Gatsby_guideline]
+- [Gatsby.js][Gatsby]
 
 [Gatsby]: https://github.com/fora22/CreateBlog/wiki/Gatsby.js
 [Gatsby_guideline]: https://github.com/fora22/CreateBlog/wiki/Gatsby-%EA%B0%80%EC%9D%B4%EB%93%9C%EB%9D%BC%EC%9D%B8
@@ -22,5 +22,7 @@
 [Vue_hello_world]: https://github.com/fora22/CreateBlog/wiki/Vue-%EC%8B%9C%EC%9E%91%ED%95%98%EA%B8%B0-Hello-world
 # etc
 - [유용한 사이트 주소][useful_site_address]
+- [How to Anaconda Environment Export & Create?][anaconda_environment]
 
 [useful_site_address]: https://github.com/fora22/CreateBlog/wiki/%EC%9C%A0%EC%9A%A9%ED%95%9C-%EC%82%AC%EC%9D%B4%ED%8A%B8-%EC%A3%BC%EC%86%8C
+[anaconda_environment]: https://github.com/fora22/CreateBlog/wiki/How-to-Anaconda-Environment-Export-&-Create%3F
