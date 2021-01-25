@@ -1,3 +1,10 @@
+# Gatsby
+- [Gatsby 가이드라인](Gatsby_guideline)
+- [Gatsby.js](Gatsby)
+
+[Gatsby]: https://github.com/fora22/CreateBlog/wiki/Gatsby.js
+[Gatsby_guideline]: https://github.com/fora22/CreateBlog/wiki/Gatsby-%EA%B0%80%EC%9D%B4%EB%93%9C%EB%9D%BC%EC%9D%B8
+
 # React
 - [React 시작하기 Hello world][react_hello_world]
 - [React Developer Tools][React_Developer_Tools]
